@@ -13,8 +13,8 @@ github.com/essentialkaos/check v1.4.1 h1:SuxXzrbokPGTPWxGRnzy0hXvtb44mtVrdNxgPa1
 github.com/essentialkaos/check v1.4.1/go.mod h1:xQOYwFvnxfVZyt5Qvjoa1SxcRqu5VyP77pgALr3iu+M=
 github.com/essentialkaos/depsy v1.3.1 h1:00k9QcMsdPM4IzDaEFHsTHBD/zoM0oxtB5+dMUwbQa8=
 github.com/essentialkaos/depsy v1.3.1/go.mod h1:B5+7Jhv2a2RacOAxIKU2OeJp9QfZjwIpEEPI5X7auWM=
-github.com/essentialkaos/ek/v14 v14.6.3 h1:oWG/Y86flNVz1/oU4cogVyaEhc4f/RRE1HJjm4rv93w=
-github.com/essentialkaos/ek/v14 v14.6.3/go.mod h1:xrZDkHsJ+YML02wlprxYBNjtb2h29f1s/Qmd0Ejl2bY=
+github.com/essentialkaos/ek/v14 v14.6.4 h1:WUEZZqT84QY5J8T+FDt6MPLD6xI2mCvE2+4y+7RUsZs=
+github.com/essentialkaos/ek/v14 v14.6.4/go.mod h1:xrZDkHsJ+YML02wlprxYBNjtb2h29f1s/Qmd0Ejl2bY=
 github.com/essentialkaos/go-linenoise/v3 v3.7.0 h1:a/DzU6GFBmrKJxNAzaYbLGN6yFnIMIFaWxvSWmeCEp0=
 github.com/essentialkaos/go-linenoise/v3 v3.7.0/go.mod h1:IhOWE0rvvu3aPmGko/C4SoZdhbko9eTuwe5yyw7/uQ8=
 github.com/klauspost/compress v1.20.5 h1:rJj5VjH4xQxbnLphg6eqUcDxRFCw1jpMdDY9qXlrwSs=
